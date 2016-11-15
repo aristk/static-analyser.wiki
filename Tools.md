@@ -12,3 +12,5 @@
     2. [Virtual destructor](http://stackoverflow.com/questions/461203/when-to-use-virtual-destructors)
     3. Smart pointers
     4. [Static class members](https://www.tutorialspoint.com/cplusplus/cpp_static_members.htm)
+8. Design Patterns:
+    1. [Monostate](http://wiki.c2.com/?MonostatePattern)
