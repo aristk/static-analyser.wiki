@@ -3,7 +3,7 @@
 3. Flex/Bison
 4. [Toy LLVM compiler](http://gnuu.org/2009/09/18/writing-your-own-toy-compiler/)
 5. [Cryptominisat](https://github.com/msoos/cryptominisat/releases/tag/5.0.1)
-6. [Google Test](https://github.com/google/googletest/releases)
+6. [Google Test + Mock](https://github.com/google/googletest/releases)
     1. [Integration with CLion](https://blog.jetbrains.com/clion/2015/10/new-clion-1-2-eap-build-brings-you-google-test/)
 7. C++
     1. [Exception in constructor](https://isocpp.org/wiki/faq/exceptions#ctors-can-throw)
