@@ -11,3 +11,4 @@
     1. [Exception in constructor](https://isocpp.org/wiki/faq/exceptions#ctors-can-throw)
     2. [Virtual destructor](http://stackoverflow.com/questions/461203/when-to-use-virtual-destructors)
     3. Smart pointers
+    4. [Static class members](https://www.tutorialspoint.com/cplusplus/cpp_static_members.htm)
