@@ -1,6 +1,6 @@
 Abstract Syntax Tree (AST):
 
-* Transformation of AST should be done inside AST, otherwise it would be a lot of dynamic_cast's.
+* Transformation of AST should be done inside AST (in method for each node), otherwise it would be a lot of dynamic_cast's.
 * Unique integers could mapped into unsigned integers to minimise used bits per integer variables (mapping could be done in Integer AST-node as Monostate design pattern).
 
 Flex/Bison:
