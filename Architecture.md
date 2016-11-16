@@ -9,4 +9,4 @@ Flex/Bison:
 
 SAT transformation:
 
-* We could minimise number of used Boolean variable per variable (see remark in AST section).
+* We could minimise number of used Boolean variable per integer (see remark in AST section).
